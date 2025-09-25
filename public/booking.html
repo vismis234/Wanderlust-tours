@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Booking - Wanderlust Tours</title><link rel='stylesheet' href='style.css'></head><body>
+<header class='navbar'><div class='container'><a class='brand' href='/'><strong>Wanderlust Tours</strong></a></div></header>
+<main class='container' style='padding:1.25rem 0'><h2>Book a Tour</h2>
+<div style='display:grid;grid-template-columns:1fr 360px;gap:1rem'>
+<section class='form-card'>
+<form id='bookingForm' style='display:grid;gap:.6rem'>
+<select id='tourSelect' name='tourId' required><option>Loading...</option></select>
+<input id='destination' name='destination' placeholder='Destination' required>
+<div style='display:flex;gap:.6rem;flex-wrap:wrap'><input id='checkIn' name='checkIn' type='date' required><input id='checkOut' name='checkOut' type='date' required></div>
+<input id='guests' name='guests' type='number' min='1' value='1' required>
+<input id='name' name='name' placeholder='Full name' required>
+<input id='email' name='email' type='email' placeholder='Email' required>
+<input id='phone' name='phone' placeholder='Phone'>
+<div style='display:flex;gap:.6rem'><button type='button' id='calcBtn' class='btn primary'>Calculate</button><div id='calcStatus'></div></div>
+<button type='submit' class='btn primary'>Confirm Booking</button>
+</form>
+</section>
+<aside class='form-card'>
+<h3>Summary</h3>
+<p><strong>Tour:</strong> <span id='sumTour'>—</span></p>
+<p><strong>Price per person:</strong> <span id='sumPrice'>—</span></p>
+<p><strong>Nights:</strong> <span id='sumNights'>—</span></p>
+<p><strong>Guests:</strong> <span id='sumGuests'>—</span></p>
+<hr>
+<p><strong>Total:</strong> <span id='sumTotal'>—</span></p>
+</aside>
+</div></main>
+<footer class='footer'><div class='container'>&copy; 2025 Wanderlust Tours</div></footer>
+<script src='js/booking.js'></script>
+</body></html>

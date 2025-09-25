@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Booking Confirmation</title><link rel='stylesheet' href='style.css'></head><body>
+<header class='navbar'><div class='container'><a class='brand' href='/'><strong>Wanderlust Tours</strong></a></div></header>
+<main class='container' style='padding:2rem 0'><h2>Booking Confirmed</h2>
+<div class='form-card'>
+<p>Thank you, <strong id='name'></strong>! Your booking has been received.</p>
+<p><strong>Reference:</strong> <span id='ref'></span></p>
+<p><strong>Destination:</strong> <span id='dest'></span></p>
+<p><strong>Check-in:</strong> <span id='checkIn'></span></p>
+<p><strong>Check-out:</strong> <span id='checkOut'></span></p>
+<p><strong>Guests:</strong> <span id='guests'></span></p>
+<p><strong>Total:</strong> <span id='total'></span></p>
+<p style='margin-top:1rem'><a href='/' class='btn primary'>Back to Home</a> <a href='/booking' class='btn'>Book another trip</a></p>
+</div></main>
+<script>const params = new URLSearchParams(location.search); document.getElementById('ref').textContent = params.get('ref')||''; document.getElementById('name').textContent = params.get('name')||''; document.getElementById('dest').textContent = params.get('dest')||''; document.getElementById('checkIn').textContent = params.get('checkIn')||''; document.getElementById('checkOut').textContent = params.get('checkOut')||''; document.getElementById('guests').textContent = params.get('guests')||''; document.getElementById('total').textContent = params.get('total')?('$'+Number(params.get('total')).toLocaleString()):'';</script>
+</body></html>

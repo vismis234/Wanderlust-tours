@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Admin - Wanderlust</title><link rel='stylesheet' href='style.css'></head><body>
+<header class='navbar'><div class='container'><a class='brand' href='/'><strong>Admin</strong></a></div></header>
+<main class='container' style='padding:1rem 0'><h2>Bookings Dashboard</h2>
+<div class='controls' style='margin-bottom:1rem'>
+  <input id='search' class='search' placeholder='Search by name or destination'>
+  <select id='filterStatus' class='search'><option value=''>All statuses</option><option value='Pending'>Pending</option><option value='Approved'>Approved</option><option value='Cancelled'>Cancelled</option></select>
+  <button id='refresh' class='btn'>Refresh</button>
+</div>
+<table class='table' id='bookingsTable'><thead><tr><th>Ref</th><th>Name</th><th>Email</th><th>Destination</th><th>Dates</th><th>Guests</th><th>Status</th><th>Action</th></tr></thead><tbody></tbody></table>
+</main>
+<script src='js/admin.js'></script>
+</body></html>

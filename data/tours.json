@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "Bali Adventure",
+    "location": "Bali, Indonesia",
+    "duration": "7 days",
+    "groupSize": "Max 10 people",
+    "price": 899,
+    "description": "Experience the beauty of Bali with beaches, temples, and rice terraces.",
+    "image": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=800&q=60",
+    "highlights": [
+      "Beach visits",
+      "Temple tours",
+      "Cultural experiences",
+      "Local cuisine"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Santorini Experience",
+    "location": "Santorini, Greece",
+    "duration": "5 days",
+    "groupSize": "Max 8 people",
+    "price": 1299,
+    "description": "Enjoy Santorini\u2019s white buildings, blue domes, and the Aegean Sea.",
+    "image": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=60",
+    "highlights": [
+      "Sunset views",
+      "Wine tasting",
+      "Boat tours",
+      "Local cuisine"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Paris City Tour",
+    "location": "Paris, France",
+    "duration": "4 days",
+    "groupSize": "Max 12 people",
+    "price": 1099,
+    "description": "Discover Paris with the Eiffel Tower, Louvre, and Seine River.",
+    "image": "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "highlights": [
+      "Eiffel Tower",
+      "Louvre Museum",
+      "Seine River Cruise",
+      "French cuisine"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Tokyo Cultural Journey",
+    "location": "Tokyo, Japan",
+    "duration": "6 days",
+    "groupSize": "Max 10 people",
+    "price": 1499,
+    "description": "Traditional and modern Tokyo with temples, sushi, and gardens.",
+    "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=60",
+    "highlights": [
+      "Temple visits",
+      "Sushi making class",
+      "Bullet train experience",
+      "Traditional gardens"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "New York Explorer",
+    "location": "New York, USA",
+    "duration": "5 days",
+    "groupSize": "Max 15 people",
+    "price": 1399,
+    "description": "Explore NYC\u2019s skyline, Times Square, and Central Park.",
+    "image": "https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=800&q=60",
+    "highlights": [
+      "Statue of Liberty",
+      "Times Square",
+      "Central Park",
+      "Broadway show"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dubai Luxury Escape",
+    "location": "Dubai, UAE",
+    "duration": "4 days",
+    "groupSize": "Max 12 people",
+    "price": 1599,
+    "description": "Discover Dubai with desert safaris, luxury malls, and Burj Khalifa.",
+    "image": "https://images.unsplash.com/photo-1504274066651-8d31a536b11a?auto=format&fit=crop&w=800&q=60",
+    "highlights": [
+      "Burj Khalifa",
+      "Desert safari",
+      "Dubai Mall",
+      "Dhow cruise"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Sydney Coastal Adventure",
+    "location": "Sydney, Australia",
+    "duration": "6 days",
+    "groupSize": "Max 10 people",
+    "price": 1199,
+    "description": "Sydney\u2019s Opera House, Bondi Beach, and harbor tours.",
+    "image": "https://images.unsplash.com/photo-1528072164453-f4e8ef0d475a?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "highlights": [
+      "Opera House",
+      "Bondi Beach",
+      "Harbor Cruise",
+      "Wildlife park"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Cape Town Discovery",
+    "location": "Cape Town, South Africa",
+    "duration": "7 days",
+    "groupSize": "Max 14 people",
+    "price": 1299,
+    "description": "Enjoy Cape Town\u2019s Table Mountain, vineyards, and wildlife safaris.",
+    "image": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=800&q=60",
+    "highlights": [
+      "Table Mountain",
+      "Winelands",
+      "Safari",
+      "Beaches"
+    ]
+  }
+]
